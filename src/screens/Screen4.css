@@ -1,0 +1,90 @@
+/* Screen4.css */
+
+/* Quick action buttons */
+.quick-action {
+  flex: 1;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background: #fff;
+  border: 1px solid #e5e7eb; /* light gray */
+  border-radius: 12px;
+  font-weight: 500;
+  color: #1f2937; /* dark gray text */
+  transition: all 0.25s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.quick-action:hover {
+  background: #f9fafb;
+  border-color: rgb(123, 15, 15);; /* blue highlight */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color: rgb(123, 15, 15);;
+}
+
+/* AI Panel styling */
+.ai-tip {
+  background: #f9fafb;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border-left: 4px solid rgb(123, 15, 15);;
+  font-size: 14px;
+  color: #374151;
+  transition: background 0.2s ease;
+}
+
+.ai-tip:hover {
+  background: #eef2ff;
+}
+
+/* AI input box */
+.ai-input {
+  width: calc(100% - 90px);
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.ai-input:focus {
+  border-color:rgb(123, 15, 15);
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* AI button */
+.ai-btn {
+  margin-left: 8px;
+  padding: 10px 16px;
+  background: rgb(123, 15, 15);;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.ai-btn:hover {
+  background: rgb(123, 15, 15);;
+  transform: translateY(-1px);
+}
+
+/* Container adjustments */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 14px;
+}

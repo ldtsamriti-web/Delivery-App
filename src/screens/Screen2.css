@@ -1,0 +1,9 @@
+.login-card{max-width:520px;margin:20px auto;padding:18px}
+.role-switch{display:flex;gap:8px;margin-bottom:12px}
+.role-switch button{flex:1;padding:10px;border-radius:8px;border:1px solid #ddd}
+.role-switch .active{background:var(--qs-red);color:white;border:0}
+.login-form label{display:block;margin-top:8px;font-size:13px}
+.login-form input{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd;margin-top:6px}
+.forgot{font-size:13px;text-align:right;margin-top:4px}
+.err{color:crimson;margin-top:8px}
+.primary{margin-top:12px;padding:10px 14px;background:var(--qs-red);color:white;border:0;border-radius:8px}

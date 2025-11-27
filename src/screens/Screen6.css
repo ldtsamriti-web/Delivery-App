@@ -1,0 +1,57 @@
+/* src/screens/Screen6.css */
+
+.screen6 {
+  padding: 20px;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.screen6 h2 {
+  color: #7b0f0f;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.slot-selection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.slot-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.slot-card:hover {
+  background: #f1f1f1;
+}
+
+.slot-card.selected {
+  border: 2px solid #7b0f0f;
+  background: #ffecec;
+}
+
+.confirm-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #7b0f0f;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.confirm-btn:hover {
+  background-color: #a21212;
+}

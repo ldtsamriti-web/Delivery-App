@@ -1,0 +1,7 @@
+.sidebar{width:220px;padding:12px;min-height:300px}
+.sidebar nav{display:flex;flex-direction:column;gap:8px}
+.sidebar a{color:#333;padding:8px;border-radius:8px}
+.sidebar a.active{background:var(--qs-red);color:white}
+@media (max-width:768px){
+  .sidebar{display:none}
+}
